@@ -149,3 +149,10 @@ fingerprint; it is not stored in this repository.
 ## Licence and authorship
 
 Code: GPL-3.0-or-later, see [`LICENSE`](LICENSE). Built with AI assistance; reviewed and run by the author.
+
+## Sibling project
+
+[`conformal-coverage-check`](https://github.com/xX-its-amit-Xx/conformal-coverage-check) asks the next
+question on the same table: when the model also states how sure it is, does that statement survive the
+scaffold split? A 90% prediction interval holds at 91% on a random split and 79% on unseen scaffolds, on
+10 of 10 seeds.
